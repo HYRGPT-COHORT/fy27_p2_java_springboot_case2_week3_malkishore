@@ -1,0 +1,42 @@
+# Maven build output
+target/
+*.class
+
+# Compiled WAR/JAR
+*.war
+*.jar
+!**/src/main/**/*.jar
+
+# IDE files — IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE files — Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# IDE files — VS Code
+.vscode/
+
+# IDE files — NetBeans
+nbproject/
+nbactions.xml
+nb-configuration.xml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Sensitive configuration — do not commit real credentials
+# db.properties contains database password; keep out of version control
+# If needed, provide db.properties.template in its place
